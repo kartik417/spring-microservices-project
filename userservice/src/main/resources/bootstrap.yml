@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: USERSERVICE
+  cloud:
+    config:
+      uri: http://localhost:8888
